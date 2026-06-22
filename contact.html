@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Crumbs & Cups — Artisan Bakery</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="bakery.css"/>
+</head>
+<body>
+    <nav id="main-nav">
+  <a href="index.html" class="nav-logo">Crumbs & Cups</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="service.html">Service</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+<!-- ════════════════ CONTACT ════════════════ -->
+<div id="contact">
+  <div class="contact-wrap">
+    <div class="contact-info-side">
+      <div class="eyebrow">Find Us</div>
+      <h2>Come Say<br><em style="font-family:var(--font-display);font-style:italic;font-weight:400">Hi</em></h2>
+      <p class="sub">We'd love to welcome you in-store or answer any questions.</p>
+      <div class="info-row"><div class="info-icon">📍</div><div><div class="info-lbl">Address</div><div class="info-val">Roayl University Of Phnom Penh <br>Open City</div></div></div>
+      <div class="info-row"><div class="info-icon">🕐</div><div><div class="info-lbl">Hours</div><div class="info-val">Mon–Fri: 7:00 AM – 8:00 PM<br>Sat: 8:00 AM – 9:00 PM<br>Sunday: Closed</div></div></div>
+      <div class="info-row"><div class="info-icon">📞</div><div><div class="info-lbl">Phone</div><div class="info-val">(855) 234-5678</div></div></div>
+      <div class="info-row"><div class="info-icon">✉️</div><div><div class="info-lbl">Email</div><div class="info-val">hello@crumbsandcups.com</div></div></div>
+    </div>
+    <form class="contact-form-side" action="#" method="POST">
+  <h3>Send a Message</h3>
+  <div class="f-row">
+    <div class="f-group">
+      <label>First Name</label>
+      <input id="fname" type="text" placeholder="Sokha" required />
+      <div class="f-err" id="err-fname">Required</div>
+    </div>
+    <div class="f-group">
+      <label>Last Name</label>
+      <input id="lname" type="text" placeholder="Raksa" required />
+      <div class="f-err" id="err-lname">Required</div>
+    </div>
+  </div>
+  
+  <div class="f-group">
+    <label>Email</label>
+    <input id="email" type="email" placeholder="SokhRaksa@example.com" required />
+    <div class="f-err" id="err-email">Valid email required</div>
+  </div>
+  
+  <div class="f-group">
+    <label>Subject</label>
+    <select id="subject" required>
+      <option value="">Select a subject...</option>
+      <option>General Enquiry</option>
+      <option>Custom Cake Order</option>
+      <option>Catering Request</option>
+      <option>Feedback</option>
+    </select>
+    <div class="f-err" id="err-subject">Please select a subject</div>
+  </div>
+  
+  <div class="f-group">
+    <label>Message</label>
+    <textarea id="message" placeholder="Write your message here..." required></textarea>
+    <div class="f-err" id="err-message">Required</div>
+  </div>
+  
+  <button type="submit" class="btn-submit">Send Message</button>
+  
+  <div class="success-box" id="success-msg">✓ Message sent! We'll reply within 24 hours.</div>
+</form>
+  </div>
+  
+<!--Fotter--->
+<footer>
+  <div>
+    <div class="footer-logo-txt">Crumbs & Cups</div>
+    <p>A neighbourhood artisan bakery and café serving handcrafted bakes and specialty drinks since 2020.</p>
+  </div>
+
+  <div>
+    <h4>Navigation</h4>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="service.html">Service</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <div>
+    <h4>Opening Hours</h4>
+    <p>
+      Mon–Fri: 7 AM – 8 PM<br>
+      Saturday: 8 AM – 9 PM<br>
+      Sunday: Closed
+    </p>
+  </div>
+</footer>
+
+<div class="footer-bot">
+  <p>© 2026 Crumbs & Cups. All rights reserved.</p>
+  <p>Handcrafted with love 🍞</p>
+</div>
+</body>
